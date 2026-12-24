@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بار الموكيتلات | MOAZ HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">MOAZ <span>HUB</span></span>
+        <span class="brand-sub">ديسكو حلال ١٠٠٪</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء واللايف</a>
+        <a href="events.html">السهرات</a>
+        <a href="menu.html" class="active">بار الموكيتلات</a>
+        <a href="booking.html">الحجز والـ VIP</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon-sound" id="navBeatBtn" type="button">
+          <span class="mini-eq"><i></i><i></i><i></i></span>
+          <span class="sound-label">المود</span>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">احجز مكانك</a>
+        <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="eyebrow">0% Alcohol • 100% Fresh</span>
+          <h1>بار <span class="text-pink">الموكيتلات الحلال</span></h1>
+          <p>مشروبات فريش بتتحضر لايف مع دخان الثلج الجاف وسناكس الشلة!</p>
+        </div>
+        <div class="owner-pill-card">
+          <img src="assets/owner-moaz.jpg" alt="معاذ" />
+          <div>
+            <strong>معاذ بيقترح عليك</strong>
+            <span>«موآز نيون موخيتو»</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-hero-grid">
+          <div class="menu-visual">
+            <img src="assets/mocktails.jpg" alt="موكيتلات حلال فاخرة" />
+            <div class="owner-pick-badge">
+              <img src="assets/owner-moaz.jpg" alt="معاذ" />
+              <div>
+                <strong>اختيار الأونر</strong>
+                <span>مضمون ١٠٠٪ حلال</span>
+              </div>
+            </div>
+            <div class="visual-badge">
+              <strong>0.0%</strong>
+              <span>كحول • فواكه طبيعية</span>
+            </div>
+          </div>
+
+          <div class="menu-intro">
+            <span class="eyebrow">اختار طلبك</span>
+            <h2>موكيتلات <span class="text-pink">بـ ٠٪ كحول</span> وطعم يخطفك</h2>
+            <p>كل صنف بيتجهز قدامك لايف — اضغط إضافة للسلة السريعة وهتتحفظ معاك تلقائياً.</p>
+
+            <div class="menu-tabs" id="menuTabs">
+              <button class="pill active" type="button" data-cat="halalbar">بيرة وخمر حلال 0%</button>
+              <button class="pill" type="button" data-cat="mocktails">موكيتلات حلال</button>
+              <button class="pill" type="button" data-cat="coffee">قهوة وساخن</button>
+              <button class="pill" type="button" data-cat="snacks">سناكس وبرجر</button>
+              <button class="pill" type="button" data-cat="desserts">حلويات</button>
+            </div>
+
+            <div class="order-summary-bar">
+              <span>السلة السريعة: <strong id="cartCount">0</strong> أصناف • الإجمالي: <strong id="cartTotal">0</strong> ج.م</span>
+              <div style="display:flex; gap:0.75rem; align-items:center;">
+                <button class="btn btn-primary btn-sm" id="checkoutCartBtn" type="button">تأكيد الطلب</button>
+                <button class="btn-link" id="clearCartBtn" type="button">مسح</button>
+              </div>
+            </div>
+            <div class="cart-receipt" id="cartReceipt" hidden></div>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <button class="floating-owner" id="floatingOwner" type="button" title="اضغط تسمع رسالة من معاذ">
+    <img src="assets/owner-moaz.jpg" alt="معاذ" />
+    <span>كلام الأونر<small>اضغط هنا</small></span>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-owner">
+        <img src="assets/owner-moaz.jpg" alt="معاذ" />
+        <div>
+          <span class="brand-mark">MOAZ <span>HUB</span></span>
+          <p>تحت إدارة وإشراف الأونر معاذ • ديسكو حلال ١٠٠٪</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء</a>
+        <a href="events.html">السهرات</a>
+        <a href="menu.html">المينيو</a>
+        <a href="booking.html">الحجز</a>
+      </div>
+      <div class="footer-copy">© <span id="yearNow">2026</span> MOAZ HUB</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
