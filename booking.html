@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحجز والـ VIP | MOAZ HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">MOAZ <span>HUB</span></span>
+        <span class="brand-sub">ديسكو حلال ١٠٠٪</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء واللايف</a>
+        <a href="events.html">السهرات</a>
+        <a href="menu.html">بار الموكيتلات</a>
+        <a href="booking.html" class="active">الحجز والـ VIP</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon-sound" id="navBeatBtn" type="button">
+          <span class="mini-eq"><i></i><i></i><i></i></span>
+          <span class="sound-label">المود</span>
+        </button>
+        <a href="#bookingFormAnchor" class="btn btn-primary btn-sm">احجز الآن</a>
+        <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="eyebrow">تذاكر وقعدات VIP</span>
+          <h1>احجز مكانك في <span class="text-pink">MOAZ HUB</span></h1>
+          <p>اختار باقتك واحصل على تذكرة رقمية فورية مختومة بختم الأونر معاذ!</p>
+        </div>
+        <div class="owner-pill-card">
+          <img src="assets/owner-moaz.jpg" alt="معاذ" />
+          <div>
+            <strong>ختم الأونر الرسمي</strong>
+            <span>حجز مضمون ودفع عند الوصول</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Packages -->
+    <section class="section">
+      <div class="container">
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-head">
+              <h3>دخول فردي</h3>
+              <p>مناسبة لتجربة أجواء المكان</p>
+              <div class="price"><strong>250</strong> <span>ج.م / فرد</span></div>
+            </div>
+            <ul>
+              <li>✓ دخول منطقة الإضاءة والدف اللايف</li>
+              <li>✓ مشروب موكيتل سيجنتشر مجاني</li>
+              <li>✓ جولة ألعاب بورد جيمز مفتوحة</li>
+              <li>✓ واي فاي فائق السرعة</li>
+            </ul>
+            <button class="btn btn-outline btn-full select-plan-btn" type="button" data-plan="دخول فردي — 250 ج.م">اختار الباقة</button>
+          </article>
+
+          <article class="price-card featured">
+            <div class="popular-badge">الأكتر طلباً</div>
+            <div class="price-head">
+              <h3>ترابيزة الشلة VIP</h3>
+              <p>لغاية ٦ أفراد في قلب الحدث</p>
+              <div class="price"><strong>1,400</strong> <span>ج.م / ترابيزة</span></div>
+            </div>
+            <ul>
+              <li>✓ ترابيزة قريبة من الاستيدج والأورج</li>
+              <li>✓ ٦ موكيتلات بدخان الثلج الجاف</li>
+              <li>✓ بلاتر سناكس وناشوز عائلي مشترك</li>
+              <li>✓ ساعة بلايستيشن 5 أو بلياردو هدية</li>
+              <li>✓ صورة تذكارية مع معاذ (اختياري)</li>
+            </ul>
+            <button class="btn btn-primary btn-full select-plan-btn" type="button" data-plan="ترابيزة الشلة VIP — 1,400 ج.م">احجز الـ VIP</button>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <h3>لاونج المناسبات</h3>
+              <p>أعياد ميلاد واحتفالات لغاية ١٥ فرد</p>
+              <div class="price"><strong>3,500</strong> <span>ج.م / لاونج</span></div>
+            </div>
+            <ul>
+              <li>✓ غرفة VIP خاصة بعزل صوتي كامل</li>
+              <li>✓ تورتة احتفال وتزيين بالون</li>
+              <li>✓ بار موكيتلات مفتوح لمدة ٣ ساعات</li>
+              <li>✓ إهداء خاص على شاشات القاعة</li>
+            </ul>
+            <button class="btn btn-outline btn-full select-plan-btn" type="button" data-plan="لاونج المناسبات — 3,500 ج.م">احجز اللاونج</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section" id="bookingFormAnchor" style="padding-top: 20px;">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <span class="eyebrow">احجز في ٣٠ ثانية</span>
+          <h2>تذكرتك هتطلعلك <span class="text-pink">فوراً</span></h2>
+          <p>الدفع عند الوصول بدون أي رسوم مسبقة. اعرض الكود على الريسبشن واستمتع بالسهرة.</p>
+
+          <div class="info-list">
+            <div class="info-item"><div><strong>العنوان</strong><span>القاهرة الجديدة — التجمع الخامس، مول النيون الدور التاني</span></div></div>
+            <div class="info-item"><div><strong>مواعيد العمل</strong><span>يومياً من 6:00 مساءً حتى 2:00 صباحاً</span></div></div>
+            <div class="info-item"><div><strong>واتساب والحجوزات</strong><span dir="ltr">0100 234 5678</span></div></div>
+          </div>
+
+          <div class="owner-contact-card">
+            <img src="assets/owner-moaz.jpg" alt="معاذ الأونر" />
+            <div>
+              <strong>مكتب الأونر معاذ</strong>
+              <span>عندك حفلة خاصة أو عيد ميلاد؟ سيبلنا ملاحظة في الفورم وهنظبطلك كل حاجة!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <form id="bookingForm" class="booking-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="guestName">الاسم بالكامل</label>
+                <input type="text" id="guestName" placeholder="مثال: أحمد علي" required />
+              </div>
+              <div class="field">
+                <label for="guestPhone">رقم الموبايل</label>
+                <input type="tel" id="guestPhone" placeholder="010xxxxxxxx" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="bookingDate">تاريخ السهرة</label>
+                <input type="date" id="bookingDate" required />
+              </div>
+              <div class="field">
+                <label for="guestCount">عدد الأفراد</label>
+                <select id="guestCount">
+                  <option value="1">فرد واحد</option>
+                  <option value="2">2 أفراد</option>
+                  <option value="4" selected>4 أفراد</option>
+                  <option value="6">6 أفراد (VIP)</option>
+                  <option value="10">10 أفراد</option>
+                  <option value="15">15 فرد (مناسبة خاصة)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="bookingPlan">الباقة / السهرة</label>
+              <select id="bookingPlan">
+                <option value="دخول فردي — 250 ج.م">دخول فردي — 250 ج.م</option>
+                <option value="ترابيزة الشلة VIP — 1,400 ج.م" selected>ترابيزة الشلة VIP — 1,400 ج.م</option>
+                <option value="لاونج المناسبات — 3,500 ج.م">لاونج المناسبات — 3,500 ج.م</option>
+                <option value="ليلة الدف والليزر — الخميس 8:30 م">ليلة الدف والليزر — الخميس 8:30 م</option>
+                <option value="سهرة النور والعائلة — الجمعة 7:00 م">سهرة النور والعائلة — الجمعة 7:00 م</option>
+                <option value="بطولة موآز فيفا & بلياردو — السبت 9:00 م">بطولة موآز فيفا & بلياردو — السبت 9:00 م</option>
+                <option value="أوبن مايك وأناشيد عصرية — الثلاثاء 8:00 م">أوبن مايك وأناشيد عصرية — الثلاثاء 8:00 م</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="bookingNotes">ملاحظات إضافية (اختياري)</label>
+              <textarea id="bookingNotes" rows="2" placeholder="عيد ميلاد، طلب تورتة، ترابيزة قريبة من الاستيدج..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full">تأكيد الحجز وإصدار التذكرة</button>
+          </form>
+
+          <div class="ticket-card" id="ticketCard" hidden>
+            <div class="ticket-owner-seal">
+              <img src="assets/owner-moaz.jpg" alt="ختم معاذ" />
+              <span class="ticket-seal-tag">ختم معاذ ✓</span>
+            </div>
+            <div>
+              <h3 style="margin:0 0 0.25rem;">تم تأكيد حجزك في MOAZ HUB!</h3>
+              <p style="margin:0; color: var(--muted); font-size:0.9rem;">التذكرة دي معتمدة ومختومة من الأونر</p>
+            </div>
+            <div class="ticket-code-box">
+              <span>كود الحجز</span>
+              <strong id="ticketCode">MH-0000</strong>
+              <button class="btn-link" id="copyCodeBtn" type="button">نسخ الكود</button>
+            </div>
+            <div class="ticket-details" id="ticketDetails"></div>
+            <button class="btn btn-outline btn-full" id="newBookingBtn" type="button">عمل حجز جديد</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="eyebrow">أسئلة سريعة</span>
+          <h2>الأسئلة <span class="text-pink">الشائعة</span></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>يعني إيه ديسكو حلال فعلاً؟</summary>
+            <p>نفس إضاءة الديسكو والليزر والموكيتلات والطاقة العالية، لكن بـ ٠٪ كحول، مفيش شيشة، وإيقاعات دف وأورج نظيفة ١٠٠٪.</p>
+          </details>
+          <details class="faq-item">
+            <summary>المكان مناسب للعائلات؟</summary>
+            <p>طبعاً! يوم الجمعة مخصص بالكامل للعائلات، وباقي الأيام فيه مناطق خاصة ومريحة وأمن على مدار الساعة.</p>
+          </details>
+          <details class="faq-item">
+            <summary>أقدر أحتفل بعيد ميلاد في MOAZ HUB؟</summary>
+            <p>أكيد! اختار باقة "لاونج المناسبات" مع تورتة وتزيين وإهداء خاص على شاشات القاعة.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="floating-owner" id="floatingOwner" type="button" title="اضغط تسمع رسالة من معاذ">
+    <img src="assets/owner-moaz.jpg" alt="معاذ" />
+    <span>كلام الأونر<small>اضغط هنا</small></span>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-owner">
+        <img src="assets/owner-moaz.jpg" alt="معاذ" />
+        <div>
+          <span class="brand-mark">MOAZ <span>HUB</span></span>
+          <p>تحت إدارة وإشراف الأونر معاذ • ديسكو حلال ١٠٠٪</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء</a>
+        <a href="events.html">السهرات</a>
+        <a href="menu.html">المينيو</a>
+        <a href="booking.html">الحجز</a>
+      </div>
+      <div class="footer-copy">© <span id="yearNow">2026</span> MOAZ HUB</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
