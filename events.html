@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السهرات والفعاليات | MOAZ HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">MOAZ <span>HUB</span></span>
+        <span class="brand-sub">ديسكو حلال ١٠٠٪</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء واللايف</a>
+        <a href="events.html" class="active">السهرات</a>
+        <a href="menu.html">بار الموكيتلات</a>
+        <a href="booking.html">الحجز والـ VIP</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon-sound" id="navBeatBtn" type="button">
+          <span class="mini-eq"><i></i><i></i><i></i></span>
+          <span class="sound-label">المود</span>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">احجز مكانك</a>
+        <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="eyebrow">جدول الأسبوع</span>
+          <h1>سهرات <span class="text-pink">موآز هاب</span></h1>
+          <p>كل ليلة لها ثيم مختلف — من الدف والليزر لبطولات فيفا وسهرة العائلات!</p>
+        </div>
+        <div class="owner-pill-card">
+          <img src="assets/owner-moaz.jpg" alt="معاذ" />
+          <div>
+            <strong>تحت إشراف معاذ</strong>
+            <span>مضيف كل السهرات الرسمية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <h2>اختار <span class="text-pink">سهرتك</span> الجاية</h2>
+          </div>
+          <div class="filter-pills" id="eventFilters">
+            <button class="pill active" type="button" data-filter="all">الكل</button>
+            <button class="pill" type="button" data-filter="youth">شباب</button>
+            <button class="pill" type="button" data-filter="family">عائلات</button>
+            <button class="pill" type="button" data-filter="tournament">بطولات</button>
+          </div>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card" data-type="youth">
+            <div class="event-date">
+              <strong>الخميس</strong>
+              <span>8:30 م</span>
+            </div>
+            <div class="event-body">
+              <div class="event-top-row">
+                <span class="tag">شباب</span>
+                <span class="host-stamp"><img src="assets/owner-moaz.jpg" alt="معاذ" /> هوست: معاذ</span>
+              </div>
+              <h3>ليلة الدف والليزر</h3>
+              <p>عرض أورج ودف لايف مع إضاءة حماسية وموكيتلات فريش طول الليل.</p>
+              <div class="event-meta">
+                <span>التذكرة: <strong>250 ج.م</strong></span>
+                <a class="btn-link" href="booking.html?plan=%D9%84%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%20%D9%88%D8%A7%D9%84%D9%84%D9%8A%D8%B2%D8%B1%20%E2%80%94%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%208%3A30%20%D9%85">احجز السهرة ←</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-type="family">
+            <div class="event-date">
+              <strong>الجمعة</strong>
+              <span>7:00 م</span>
+            </div>
+            <div class="event-body">
+              <div class="event-top-row">
+                <span class="tag">عائلات</span>
+                <span class="host-stamp"><img src="assets/owner-moaz.jpg" alt="معاذ" /> إشراف معاذ</span>
+              </div>
+              <h3>سهرة النور والعائلة</h3>
+              <p>أجواء دافئة للعائلات والأصحاب مع فقرات ألعاب جماعية، مسابقات بجوائز فورية، وبوفيه حلويات.</p>
+              <div class="event-meta">
+                <span>التذكرة: <strong>200 ج.م</strong></span>
+                <a class="btn-link" href="booking.html?plan=%D8%B3%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%207%3A00%20%D9%85">احجز السهرة ←</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-type="tournament">
+            <div class="event-date">
+              <strong>السبت</strong>
+              <span>9:00 م</span>
+            </div>
+            <div class="event-body">
+              <div class="event-top-row">
+                <span class="tag">بطولات</span>
+                <span class="host-stamp"><img src="assets/owner-moaz.jpg" alt="معاذ" /> كأس معاذ</span>
+              </div>
+              <h3>بطولة موآز فيفا & بلياردو</h3>
+              <p>دوري خروج المغلوب على شاشات عملاقة مع تعليق لايف وجوائز كاش وعضويات VIP للفائزين.</p>
+              <div class="event-meta">
+                <span>الاشتراك: <strong>150 ج.م</strong></span>
+                <a class="btn-link" href="booking.html?plan=%D8%A8%D8%B7%D9%88%D9%84%D8%A9%20%D9%85%D9%88%D8%A2%D8%B2%20%D9%81%D9%8A%D9%81%D8%A7%20%26%20%D8%A8%D9%84%D9%8A%D8%A7%D8%B1%D8%AF%D9%88%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA%209%3A00%20%D9%85">احجز مكانك ←</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-type="youth">
+            <div class="event-date">
+              <strong>الثلاثاء</strong>
+              <span>8:00 م</span>
+            </div>
+            <div class="event-body">
+              <div class="event-top-row">
+                <span class="tag">شباب</span>
+                <span class="host-stamp"><img src="assets/owner-moaz.jpg" alt="معاذ" /> هوست: معاذ</span>
+              </div>
+              <h3>أوبن مايك وأناشيد عصرية</h3>
+              <p>منصة مفتوحة للمواهب الشابة في الإنشاد والعزف النظيف والإلقاء مع إضاءة مسرح كاملة.</p>
+              <div class="event-meta">
+                <span>التذكرة: <strong>180 ج.م</strong></span>
+                <a class="btn-link" href="booking.html?plan=%D8%A3%D9%88%D8%A8%D9%86%20%D9%85%D8%A7%D9%8A%D9%83%20%D9%88%D8%A3%D9%86%D8%A7%D8%B4%D9%8A%D8%AF%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%208%3A00%20%D9%85">احجز السهرة ←</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="floating-owner" id="floatingOwner" type="button" title="اضغط تسمع رسالة من معاذ">
+    <img src="assets/owner-moaz.jpg" alt="معاذ" />
+    <span>كلام الأونر<small>اضغط هنا</small></span>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-owner">
+        <img src="assets/owner-moaz.jpg" alt="معاذ" />
+        <div>
+          <span class="brand-mark">MOAZ <span>HUB</span></span>
+          <p>تحت إدارة وإشراف الأونر معاذ • ديسكو حلال ١٠٠٪</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="vibes.html">الأجواء</a>
+        <a href="events.html">السهرات</a>
+        <a href="menu.html">المينيو</a>
+        <a href="booking.html">الحجز</a>
+      </div>
+      <div class="footer-copy">© <span id="yearNow">2026</span> MOAZ HUB</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
